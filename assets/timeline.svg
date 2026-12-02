@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="180" viewBox="0 0 1000 180" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs><linearGradient id="tr" x1="0" x2="1"><stop offset="0" stop-color="#c4a6e8" stop-opacity=".25"/><stop offset="1" stop-color="#ffb35c"/></linearGradient>
+<linearGradient id="bgt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a1733"/><stop offset="1" stop-color="#140d1c"/></linearGradient></defs>
+<style>.pu{transform-origin:900px 70px;animation:pu 2.4s ease-out infinite}@keyframes pu{0%{transform:scale(1);opacity:.9}100%{transform:scale(2.6);opacity:0}}
+.fl{stroke-dasharray:6 10;animation:fl 1.6s linear infinite}@keyframes fl{to{stroke-dashoffset:-16}}</style>
+<rect x=".5" y=".5" width="999" height="179" rx="18" fill="url(#bgt)" stroke="#c4a6e8" stroke-opacity=".25"/>
+<line x1="100" y1="70" x2="900" y2="70" stroke="url(#tr)" stroke-width="3"/>
+<line class="fl" x1="100" y1="70" x2="900" y2="70" stroke="#fff" stroke-opacity=".35" stroke-width="1.5"/>
+<g>
+  
+  <circle cx="100" cy="70" r="7" fill="#2a1733" stroke="#c4a6e8" stroke-width="2.5"/>
+  <text x="100" y="42" text-anchor="middle" font-size="14" font-weight="600" fill="#c4a6e8" letter-spacing="1">2019</text>
+  <text x="100" y="108" text-anchor="middle" font-size="17" font-weight="700" fill="#f6eff9">Nest Tech</text>
+  <text x="100" y="130" text-anchor="middle" font-size="13" fill="#d9cbe6">Software Developer</text>
+  <text x="100" y="150" text-anchor="middle" font-size="12" fill="#9d8db0">Education platform</text></g><g>
+  
+  <circle cx="300" cy="70" r="7" fill="#2a1733" stroke="#c4a6e8" stroke-width="2.5"/>
+  <text x="300" y="42" text-anchor="middle" font-size="14" font-weight="600" fill="#c4a6e8" letter-spacing="1">2020</text>
+  <text x="300" y="108" text-anchor="middle" font-size="17" font-weight="700" fill="#f6eff9">Lansium</text>
+  <text x="300" y="130" text-anchor="middle" font-size="13" fill="#d9cbe6">Technical Leader</text>
+  <text x="300" y="150" text-anchor="middle" font-size="12" fill="#9d8db0">Business platform · led 7</text></g><g>
+  
+  <circle cx="500" cy="70" r="7" fill="#2a1733" stroke="#c4a6e8" stroke-width="2.5"/>
+  <text x="500" y="42" text-anchor="middle" font-size="14" font-weight="600" fill="#c4a6e8" letter-spacing="1">2024</text>
+  <text x="500" y="108" text-anchor="middle" font-size="17" font-weight="700" fill="#f6eff9">LTV Software</text>
+  <text x="500" y="130" text-anchor="middle" font-size="13" fill="#d9cbe6">Senior SWE → Team Leader</text>
+  <text x="500" y="150" text-anchor="middle" font-size="12" fill="#9d8db0">Ship-to-shore sync for HMM</text></g><g>
+  
+  <circle cx="700" cy="70" r="7" fill="#2a1733" stroke="#c4a6e8" stroke-width="2.5"/>
+  <text x="700" y="42" text-anchor="middle" font-size="14" font-weight="600" fill="#c4a6e8" letter-spacing="1">2025</text>
+  <text x="700" y="108" text-anchor="middle" font-size="17" font-weight="700" fill="#f6eff9">Kenanga</text>
+  <text x="700" y="130" text-anchor="middle" font-size="13" fill="#d9cbe6">Senior Full Stack Dev</text>
+  <text x="700" y="150" text-anchor="middle" font-size="12" fill="#9d8db0">Kenanga Reach banking app</text></g><g>
+  <circle cx="900" cy="70" r="9" fill="none" stroke="#ffb35c" stroke-width="2" class="pu"/>
+  <circle cx="900" cy="70" r="7" fill="#ffb35c" stroke="#ffb35c" stroke-width="2.5"/>
+  <text x="900" y="42" text-anchor="middle" font-size="14" font-weight="600" fill="#ffb35c" letter-spacing="1">2026</text>
+  <text x="900" y="108" text-anchor="middle" font-size="17" font-weight="700" fill="#f6eff9">Arobid</text>
+  <text x="900" y="130" text-anchor="middle" font-size="13" fill="#d9cbe6">Lead Backend Engineer</text>
+  <text x="900" y="150" text-anchor="middle" font-size="12" fill="#9d8db0">B2B platform · 500K+ companies</text></g></svg>
