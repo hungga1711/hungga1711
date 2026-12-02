@@ -1,49 +1,24 @@
-## Nice to see you 👋
+### Hi, I'm Hung 👋
 
-<p>Hi. I'm Hung, Senior Software Engineer from 🇻🇳 VietNam</p>
+Senior Software Engineer and Team Leader in Vietnam. 8+ years in software, mostly backend, ~4 years leading teams of up to 7.
+I design event-driven platforms on Kafka, NestJS and Spring Boot, and work AI-native: multi-agent Claude Code workflows on a harness of specs, custom skills and shared context.
 
-```javascript
-const hung = {
-  frontend: [ReactJS/NextJS, React Native],
-  backend: [NodeJS/NestJS, Java Spring Boot],
-  database: [PostgresSQL, MongoDB],
-  devops: [Docker, ArgoCD, GitHub Action, K8s],
-  architecture: [Microservices, Microfrontend, CQRS, Event Driven],
-  other: [Apache Kafka, Redis, Keycloak, K6],
-  languageSpoken: [Vietnamese, English]
-};
-```
-<p>I’m exploring AI/LLM integration to build smarter, more efficient software.</p>
+- **10,000+ → 13** Kafka connectors, syncing ships to shore over 1 KB/s links
+- **500K+** companies on a B2B platform I rebuilt
+- **5–10 s** to open a 1.5 GB 3D model, down from 30 s–2 min
 
-## 🐣 More about me
-[![user:9787233's SO profile](https://stackoverflow-readme-profile.johannchopin.fr/profile/9787233?theme=cobalt&website=true&location=true)](https://stackoverflow.com/users/9787233/hung-tran)
+**Backend:** TypeScript · Node.js · NestJS · Java Spring Boot · Microservices · Event-driven · CQRS\
+**Data & Messaging:** Kafka · Debezium CDC · PostgreSQL · MongoDB · Redis · Elasticsearch\
+**Frontend & Mobile:** React · Next.js · React Native · Tauri · Three.js\
+**DevOps:** Docker · Kubernetes · ArgoCD · GitLab CI/CD · AWS · Cloudflare
 
+### Projects
+- [**workspace**](https://github.com/hungga1711/workspace): tasks, chat and your company's AI in one self-hosted app ([live demo](https://workspace.hungga1711.dev/live-demo))
+- [**ez-ai-agent**](https://github.com/hungga1711/ez-ai-agent): turn a system prompt into an AI-powered API, codebase 100% written by AI
+- [**react-native-dnd-board**](https://github.com/hungga1711/react-native-dnd-board): drag-and-drop Kanban board for React Native
 
-## ✍️ Blogs
-- [Optimizing Software for Extremely Slow Networks (1KB/s)](https://dev.to/hungga1711/optimizing-software-for-extremely-slow-networks-1kbs-1hfo)
+### Writing
+- [Optimizing Software for Extremely Slow Networks (1 KB/s)](https://dev.to/hungga1711/optimizing-software-for-extremely-slow-networks-1kbs-1hfo)
 - [How I built an open-source project generated 100% by AI](https://dev.to/hungxplorer/building-an-open-source-project-with-100-ai-generated-code-1p8i)
-- [Kafka 101 Presentation](https://www.canva.com/design/DAGgOAOQw9M/MmsEUUkGcRYBKEJtyX6yQw/edit)
-- [LLMs and Selenium Presentation](https://www.canva.com/design/DAGk8I2JEM8/E3gDxkK9wquX2LU85dXveA/edit)
 
-## ✨ Open source Projects
-<table style="width:100%">
-  <thead>
-    <tr>
-      <th align="left">🚀 Project</th>
-      <th align="center">⭐ Stars</th>
-      <th align="center">🍴 Forks</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><a href="https://github.com/hungga1711/react-native-dnd-board">react-native-dnd-board</a></td>
-      <td align="center"><img src="https://img.shields.io/github/stars/hungga1711/react-native-dnd-board?style=social" /></td>
-      <td align="center"><img src="https://img.shields.io/github/forks/hungga1711/react-native-dnd-board?style=social" /></td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/hungga1711/ez-ai-agent">ez-ai-agent</a></td>
-      <td align="center"><img src="https://img.shields.io/github/stars/hungga1711/ez-ai-agent?style=social" /></td>
-      <td align="center"><img src="https://img.shields.io/github/forks/hungga1711/ez-ai-agent?style=social" /></td>
-    </tr>
-  </tbody>
-</table>
+[Portfolio](https://hungga1711.dev) · [CV](https://hungga1711.dev/hung-tran-cv.pdf) · [LinkedIn](https://www.linkedin.com/in/hungga1711/) · [dev.to](https://dev.to/hungga1711)
