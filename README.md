@@ -8,8 +8,6 @@
 
 I'm a backend-leaning engineer with 8+ years in software and ~4 years leading teams of up to 7. I design event-driven platforms on Kafka, NestJS and Spring Boot, and I like the hard constraints: links that run at 1 KB/s, platforms that have to hold half a million companies, 3D scenes that have to open in seconds.
 
-<img src="assets/stats.svg" alt="10,000+ Kafka connectors cut to 13 at 1 KB/s; 500K+ companies on a rebuilt B2B platform; 5–10 s to open a 1.5 GB 3D model" width="100%">
-
 <img src="assets/ai.svg" alt="How I work, AI-native: multi-agent Claude Code workflows on a harness of specs, custom skills and shared context, rolled out to the team." width="100%">
 
 ### Selected work
