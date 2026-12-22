@@ -4,7 +4,7 @@
 
 [Portfolio](https://hungga1711.dev) · [Résumé](https://hungga1711.dev/hung-tran-cv.pdf) · [LinkedIn](https://www.linkedin.com/in/hungga1711/) · [dev.to](https://dev.to/hungga1711)
 
-I am a backend-leaning engineer with 8+ years in software and about 3 years leading teams of up to 7. I design event-driven systems on Kafka, NestJS and Spring Boot. I do my best work where the constraints are hard: ship-to-shore links at 1 KB/s, a legacy platform that could no longer scale, 3D scenes that have to open in seconds.
+I am a backend-leaning engineer with 8+ years in software and about 3 years leading teams of up to 7. I design event-driven systems on Kafka, NestJS and Spring Boot.
 
 Available for a senior software engineer role, strongest on the backend.
 
@@ -21,9 +21,9 @@ Available for a senior software engineer role, strongest on the backend.
 
 | Years | Role | Work |
 | --- | --- | --- |
-| 2026 | Lead Backend Engineer, Arobid | Led the rebuild of a legacy B2B platform that could no longer scale, and introduced AI-agent development, adopted by every team |
+| 2026 | Lead Backend Engineer, Arobid | Led the rebuild of a legacy B2B platform that could no longer scale and introduced AI-agent development |
 | 2025–2026 | Senior Full Stack Developer, Kenanga Investment Bank | Top-ups, withdrawals and refunds for Kenanga Reach, the bank's mobile app |
-| 2024–2025 | Senior Software Engineer → Team Leader, LTV Software | Kafka sync between ships and shore over 1 KB/s links for HMM, installed on 1,000 vessels; replaced 10,000+ Kafka connectors with 13 |
+| 2024–2025 | Senior Software Engineer → Team Leader, LTV Software | Kafka sync between ships and shore over 1 KB/s links for HMM; replaced 10,000+ Kafka connectors with 13 |
 | 2020–2023 | Software Engineer → Technical Leader, Lansium | Took a SaaS super app of 20+ Node.js microservices from concept to its first commercial release |
 | 2019 | Software Developer, Nest Tech | Rewrote a React Native app from class components to Hooks in one month |
 
